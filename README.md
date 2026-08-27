@@ -8,7 +8,7 @@ This project analyzes Netflix's content catalog using Python, SQL, and Tableau. 
 
 * Python (Pandas, Matplotlib, Seaborn)
 * SQL
-* Tableau
+* Power BI
 
 ## Analysis Performed
 
